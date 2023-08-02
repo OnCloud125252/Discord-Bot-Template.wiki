@@ -1,4 +1,3 @@
-## Invite your bot
 You can create an invite link for your bot by following these steps:  
 1. Go to "OAuth2" => "URL Generator" on your [Discord Developer Portal](https://discord.com/developers/applications) application page.
 2. Select "bot" for scopes and "Administrator" for bot permissions.
