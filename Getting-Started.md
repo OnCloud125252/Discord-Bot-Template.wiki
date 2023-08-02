@@ -1,4 +1,3 @@
-# Welcome to the Discordbot Template!
 This guide will walk you through the steps to get your Discord bot up and running in no time.  
 ***Happy coding!***
 
