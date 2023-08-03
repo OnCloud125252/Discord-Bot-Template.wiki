@@ -1,3 +1,4 @@
+# Welcome to the Discord Bot Template wiki!
 The Discord Bot Template is a powerful starting point for creating a feature-rich Discord bot, utilizing modern slash commands.  
 
 Building commands for this bot is developer-friendly, as you only need to create a file in `SlashCommands/commands`, and the built-in script will take care of the rest.
@@ -10,3 +11,9 @@ Building commands for this bot is developer-friendly, as you only need to create
 - **Error Logging**: Keep track of any unexpected errors efficiently with the integrated error logging feature.
 
 Start building your Discord bot with these powerful features using the Discord Bot Template!
+
+# Index
+- [Home](../Home)
+- [Getting Started](../Getting-Started)
+- [Invite Your Bot](../Invite-Your-Bot)
+- [Creating your first slash command](../Creating-your-first-slash-command)
