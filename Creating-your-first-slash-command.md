@@ -72,7 +72,7 @@ export default {
 ```
 
 ## 4. Test Your Command
-Start your bot using the `npm run test` command in your terminal and wait for the commands to load. Go to the server where your bot is located and type `/coinflip` in any text channel. If everything is set up correctly, your bot should reply with something like this:  
+Start your bot using the `npm run start` command in your terminal and wait for the commands to load. Go to the server where your bot is located and type `/coinflip` in any text channel. If everything is set up correctly, your bot should reply with something like this:  
 ![image](https://github.com/OnCloud125252/Discord-Bot-Template/assets/75195127/0400dc9f-17f4-4477-9e1c-edc202bc3fa7)
 
 # Customization
