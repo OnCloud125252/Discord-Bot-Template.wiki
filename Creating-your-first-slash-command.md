@@ -107,5 +107,12 @@ export default {
 };
 ```
 
+Go to the server where your bot is located and type `/coinflip <number>` in any text channel.  
+![image](https://github.com/OnCloud125252/Discord-Bot-Template/assets/75195127/da6aa7b0-f7dd-45bf-b8fc-022445edd857)  
+If everything is set up correctly, your bot should reply with something like this:  
+![image](https://github.com/OnCloud125252/Discord-Bot-Template/assets/75195127/62cc0c0d-bb97-47e8-8c0c-f55e24466420)
+
+---
+
 For more details of command builder, please visit the official [Creating Slash Commands Guide](https://discordjs.guide/creating-your-bot/slash-commands.html#creating-slash-commands).  
 If you want t build a more advanced command such as adding options, please visit the [Advanced Command Creation Guide](https://discordjs.guide/slash-commands/advanced-creation.html#advanced-command-creation).
