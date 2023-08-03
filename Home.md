@@ -14,6 +14,6 @@ Start building your Discord bot with these powerful features using the Discord B
 
 # Index
 - [Home](../Home)
-- [Getting Started](../Getting-Started)
-- [Invite Your Bot](../Invite-Your-Bot)
+- [Getting Started](../Getting-started)
+- [Invite Your Bot](../Invite-your-bot)
 - [Creating your first slash command](../Creating-your-first-slash-command)
