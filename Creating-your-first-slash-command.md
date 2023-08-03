@@ -3,7 +3,7 @@ Slash commands offer a user-friendly way to interact with your bot and allow you
 In this section, we'll cover the basic structure of a slash command, including how to define the command's name, description, options, and subcommands.
 Additionally, you'll learn how to handle the user input and execute the desired actions. Let's get started!
 
-# Learning Command structure
+# Learning command structure
 In the Discordbot Template, we use modern slash commands to enable a user-friendly and intuitive interaction with your bot. To create your first command, you'll work with two crucial sections: the **Command Builder** and the **Command Handler**.  
 
 This is the basic command structure:
@@ -12,32 +12,32 @@ import { SlashCommandBuilder } from "discord.js";
 
 
 export default {
-    // Command Builder
+    // Command builder
     data: new SlashCommandBuilder()
         .setName()
         .setDescription(),
         // Additional options and subcommands can be declared here
 
-    // Command Handler
+    // Command handler
     async execute({ client, interaction, version }) {
         // Your command's logic goes here
     }
 };
 ```
 
-## Command Builder
+## Command builder
 The Command Builder section is where you define your command's properties. Using the provided `SlashCommandBuilder` from the "discord.js" library, you can set the name and description of your command. At a minimum, every slash command should have a unique name and a description to let users know what it does. Moreover, you can also add options and subcommands to enhance the functionality and versatility of your command.
 
-## Command Handler
+## Command handler
 The Command Handler section is where you handle user input and execute the desired actions. When a user interacts with your command, all the input will be passed to the `execute` function within the command's module. This function receives three parameters: `client` (the Discord bot client), `interaction` (an object containing the user's input and other information), and `version` (the version in your package.json file). Within the execute function, you can define the logic and actions to perform based on the user's input.
 
-# Building a Coin Flip Command
+# Building a coin flip command
 This guide will show you the step-by-step process of building a Coin Flip command for your Discord bot. The Coin Flip command allows users to flip a virtual coin and receive the result (either "Heads" or "Tails") as a response from the bot. We'll start by setting up the command structure, defining its name and description, and then move on to implementing the Command Handler to handle user input and execute the coin flip logic.
 
-## 1. Create Command File
+## 1. Create command file
 Create a new file within the `SlashCommands/commands` directory and name it `coinflip.js`.
 
-## 2. Create Command Builder
+## 2. Create command builder
 Open the file and set up the command structure using the `SlashCommandBuilder` from "discord.js":
 ```js
 import { SlashCommandBuilder } from "discord.js";
@@ -50,7 +50,7 @@ export default {
 };
 ```
 
-## 3. Create Command Handler
+## 3. Create command handler
 Within the `coinflip.js` file, implement the Command Handler to handle user input and execute the coin flip logic. When a user interacts with the `/coinflip` command, the bot will generate a random result (either "Heads" or "Tails") and respond to the user.
 ```js
 import { SlashCommandBuilder } from "discord.js";
@@ -71,7 +71,7 @@ export default {
 };
 ```
 
-## 4. Test Your Command
+## 4. Test your command
 Start your bot using the `npm start` command in your terminal and wait for the slash commands to load. Go to the server where your bot is located and type `/coinflip` in any text channel. If everything is set up correctly, your bot should reply with something like this:  
 ![image](https://github.com/OnCloud125252/Discord-Bot-Template/assets/75195127/0400dc9f-17f4-4477-9e1c-edc202bc3fa7)
 
