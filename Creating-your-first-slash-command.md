@@ -85,7 +85,7 @@ export default {
     data: new SlashCommandBuilder()
         .setName("coinflip")
         .setDescription("Flip a virtual coin to get 'Heads' or 'Tails'.")
-        .addIntegerOption(option => option
+        .addIntegerOption(option => option // Add an integer option which allow user to decide how many coins will be fliped
             .setName("coins")
             .setDescription("Decides how many coins to flip")
             .setRequired(false) // Optional, set to true if you want this option to be required
