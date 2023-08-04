@@ -1,3 +1,7 @@
+# Deployment Options
+- **[Deploy to Zeabur](#deploy-to-zeabur)**: You can quickly deploy your Discord bot on Zeabur using a provided badge.
+- **[Manual Installation](#manually-install)**: You can manually install the template on your systems to have full control over the bot and customize it according to their specific needs.
+
 # Deploy to [Zeabur](https://zeabur.com/)
 You can quickly deploy your Discord bot on [Zeabur](https://zeabur.com/) using the following badge. Click on it to deploy!  
 
