@@ -1,3 +1,9 @@
+# Deploy to [Zeabur](https://zeabur.com/)
+You can quickly deploy your Discord bot on [Zeabur](https://zeabur.com/) using the following badge. Click on it to deploy!  
+
+[![Deploy to Zeabur](https://zeabur.com/button.svg)](https://zeabur.com/templates/SKHTZA?referralCode=OnCloud125252)
+
+# Manually install
 This guide will walk you through the steps to get your Discord bot up and running in no time.  
 ***Happy coding!***
 
