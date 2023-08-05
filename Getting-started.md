@@ -8,7 +8,8 @@ You can quickly deploy your Discord bot on [Zeabur](https://zeabur.com/) using t
 [![Deploy to Zeabur](https://zeabur.com/button.svg)](https://zeabur.com/templates/SKHTZA?referralCode=OnCloud125252)
 
 If you choose to deploy your bot on Zeabur, you will get the basic features included in this template.  
-> **Please note that if you want to customize the bot, add your own commands, or explore advanced features, it is recommended to follow the "Manually Install" section. This will give you full control over the bot and allow you to tailor it according to your specific needs.**
+> [!IMPORTANT]\
+> If you want to customize the bot, add your own commands, or explore advanced features, it is recommended to follow the "Manually Install" section. This will give you full control over the bot and allow you to tailor it according to your specific needs.
 
 **Features included in this template:**
 - **ChatGPT**: This bot comes with a ChatGPT feature that can read chat history and remember users' Discord names, enhancing the interaction experience.
@@ -21,6 +22,7 @@ If you choose to deploy your bot on Zeabur, you will get the basic features incl
 ## Requirements
 - **Node.js** (version 16 or higher)
 - **pnpm**  
+    > [!NOTE]\
     > **pnpm is the recommended package manager, but npm can still be used.**  
     > **You can install pnpm using `npm install -g pnpm`. For more installation option please visit [pnpm document](https://pnpm.io/installation).**
 
