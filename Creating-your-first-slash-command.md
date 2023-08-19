@@ -35,7 +35,7 @@ The Command Handler section is where you handle user input and execute the desir
 This guide will show you the step-by-step process of building a Coin Flip command for your Discord bot. The Coin Flip command allows users to flip a virtual coin and receive the result (either "Heads" or "Tails") as a response from the bot. We'll start by setting up the command structure, defining its name and description, and then move on to implementing the Command Handler to handle user input and execute the coin flip logic.
 
 ## 1. Create command file
-Create a new file within the `SlashCommands/commands` directory and name it `coinflip.js`.
+Create a new file within the `_slashCommand/commands` directory and name it `coinflip.js`.
 
 ## 2. Create command builder
 Open the file and set up the command structure using the `SlashCommandBuilder` from "discord.js":
