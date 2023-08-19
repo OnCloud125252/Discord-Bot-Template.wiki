@@ -12,6 +12,10 @@ Building commands for this bot is developer-friendly, as you only need to create
 
 Start building your Discord bot with these powerful features using the Discord Bot Template!
 
+<br>
+<br>
+<h1 align="right"><a href="./Getting-started">Next Step: Getting Started <b>⇨</b></a></h1>
+
 ---
 
 ## Index
