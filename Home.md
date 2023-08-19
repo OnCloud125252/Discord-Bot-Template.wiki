@@ -1,7 +1,7 @@
 # Welcome to the Discord Bot Template wiki!
 The Discord Bot Template is a powerful starting point for creating a feature-rich Discord bot, utilizing modern slash commands.  
 
-Building commands for this bot is developer-friendly, as you only need to create a file in `SlashCommands/commands`, and the built-in script will take care of the rest.
+Building commands for this bot is developer-friendly, as you only need to create a file in `_slashCommand/commands`, and the built-in script will take care of the rest.
 
 **Features included in this template:**
 - **ChatGPT**: This bot comes with a ChatGPT feature that can read chat history and remember users' Discord names, enhancing the interaction experience.
