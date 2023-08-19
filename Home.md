@@ -14,7 +14,13 @@ Start building your Discord bot with these powerful features using the Discord B
 
 <br>
 <br>
-<h1 align="right"><a href="./Getting-started">Next Step: Getting Started <b>⇨</b></a></h1>
+<h1 align="right">
+    <a href="Getting-started">
+        Next <b>⇨</b>
+        <br>
+        Getting Started
+    </a>
+</h1>
 
 ---
 
